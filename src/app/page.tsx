@@ -492,7 +492,7 @@ export default function Home() {
           <div className="px-5 pb-8 pt-10 sm:px-8 md:col-span-7 md:pb-36 md:pt-14 md:ps-10">
             <Eyebrow light className="md:justify-start">خبز طازج، ولذيذ دائماً</Eyebrow>
             <h1 className="mt-5 text-center text-4xl font-extrabold leading-[1.15] md:text-start md:text-6xl lg:text-[4.4rem]">
-              لحظات حلوة
+              لحظاتك الحلوة
               <br />
               <span className="text-caramel">تبدأ من هنا</span>
             </h1>
@@ -1103,7 +1103,7 @@ export default function Home() {
             <div>
               <h3 className="font-extrabold text-white">خدماتنا</h3>
               <ul className="mt-4 space-y-2.5">
-                {["كيك حسب الطلب", "ضيافة حفلات", "حلويات فاخرة", "علب هدايا", "توصيل سريع"].map((s) => (
+                {["كيك حسب الطلب", "ضيافة حفلات", "حلويات فاخرة", "علب ��دايا", "توصيل سريع"].map((s) => (
                   <li key={s}>
                     <a href="#contact" className="transition hover:text-caramel">
                       {s}

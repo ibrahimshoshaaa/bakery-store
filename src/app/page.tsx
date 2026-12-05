@@ -569,15 +569,15 @@ export default function Home() {
       {/* ============ SECTION 3: Trust strip ============ */}
       <section className="bg-surface">
         <div className="mx-auto max-w-5xl px-4">
-          <div className="mt-6 rounded-2xl bg-[#FDF5EC] px-4 py-6 shadow-[0_8px_30px_rgb(0_0_0/0.06)]">
-            <div className="grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-0 md:divide-x md:divide-x-reverse md:divide-[#E8D8C8]">
+          <div className="mt-6 rounded-2xl bg-[#FDF5EC] px-2 py-5 shadow-[0_8px_30px_rgb(0_0_0/0.06)] md:px-4 md:py-6">
+            <div className="grid grid-cols-4 gap-2 divide-x divide-x-reverse divide-[#E8D8C8] md:gap-0">
               {TRUST.map(({ icon: Icon, title, sub }) => (
-                <div key={title} className="flex flex-col items-center gap-1.5 px-2 text-center">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-caramel text-white shadow-md shadow-caramel/30">
-                    <Icon className="h-6 w-6" />
+                <div key={title} className="flex flex-col items-center gap-1.5 px-1 text-center md:px-2">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-caramel text-white shadow-md shadow-caramel/30 md:h-12 md:w-12">
+                    <Icon className="h-5 w-5 md:h-6 md:w-6" />
                   </span>
-                  <span className="font-extrabold">{title}</span>
-                  <span className="text-sm text-muted">{sub}</span>
+                  <span className="text-xs font-extrabold md:text-base">{title}</span>
+                  <span className="text-[11px] text-muted md:text-sm">{sub}</span>
                 </div>
               ))}
             </div>
